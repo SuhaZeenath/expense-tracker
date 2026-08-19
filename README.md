@@ -1,16 +1,49 @@
-# React + Vite
+# Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple full-stack Expense Tracker application built using React and Spring Boot.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new expenses
+- View all expenses
+- Edit existing expenses
+- Delete expenses
+- Store expense details in a database
+- REST API communication between frontend and backend
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
+- React
+- JavaScript
+- Vite
+- CSS
 
-## Expanding the ESLint configuration
+### Backend
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Database
+- MySQL
+
+## Expense Details
+
+Each expense contains:
+
+- Title
+- Amount
+- Category
+- Description
+- Date
+
+## How to Run
+
+### Frontend
+
+Open the frontend project in the terminal:
+
+```bash
+npm install
+npm run dev
