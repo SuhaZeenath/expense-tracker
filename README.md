@@ -47,3 +47,13 @@ Open the frontend project in the terminal:
 ```bash
 npm install
 npm run dev
+
+## Screenshots
+
+### Expense Tracker
+
+![Expense Tracker](screenshots/expense-tracker-1.png)
+
+### Expense Tracker
+
+![Expense Tracker](screenshots/expense-tracker-2.png)
